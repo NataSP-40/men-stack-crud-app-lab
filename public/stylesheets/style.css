@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Cormorant:ital,wght@0,300..700;1,300..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    background: #e6e2d3;
+    font-family: "Bodoni Moda", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 100vw;
+}
+
+.all-cakes a {
+    background-color: #6e162c;
+    color: white;
+    padding: 14px 25px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 2rem;
+}
+
+.new-cake a {
+    background-color: #6e162c;
+    color: white;
+    padding: 14px 25px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 2rem;
+}
+
+.cake-list a {
+    text-decoration: none;
+    color: rgb(42, 17, 18);
+    font-size: 18px;
+}
+
+#description {
+    width: 400px;
+    height: 50px;
+}
+
+a.button {
+    background-color: #6e162c;
+    color: white;
+    padding: 10px 15px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 1rem;
+}
+
+h1 {
+    color: rgb(47, 4, 10);
+    font-size: 2.6em;
+}

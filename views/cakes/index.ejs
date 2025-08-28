@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+    <title>Cakes Index</title>
+  </head>
+  <body>
+    <h1>All Cakes</h1>
+    <div class="new-cake">
+    <a href="/cakes/new">Add New Cake</a>
+    </div>
+    <div class="cake-list">
+    <ul>
+        <% cakes.forEach(cake => { %>
+        <li>
+          <h2><% cake.name %></h2>
+          <p><% cake.description %></p>
+            <a href="/cakes/<%= cake._id %>"> <%= cake.name %> </a>
+        </li>
+    <% }); %>
+    </ul>
+    </div>
+  </body>
+</html>

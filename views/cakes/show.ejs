@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+    <title><%= cake.name %></title>
+  </head>
+  <body>
+    <h1><%= cake.name %></h1>
+    <p><%= cake.description %></p>
+    <img src="<%= cake.image %>" alt="<%= cake.name %>" width="200">
+
+    <% if (cake.inStock) { %>
+      <p>Available</p>
+    <% } else { %>
+      <p>Out of Stock</p>
+    <% } %>
+
+    <form action="/cakes/<%=cake._id%>?_method=DELETE" method="POST">
+      <button type="submit">DELETE <%= cake.name %></button>
+    </form>&nbsp;
+    
+    <a href="/cakes/<%= cake._id %>/edit" class="button" >EDIT <%= cake.name %></a>&nbsp;
+  
+    <div class="all-cakes">
+      <a href="/cakes">Back to All Cakes</a>
+    </div>
+  </body>
+</html>

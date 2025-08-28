@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+    <title>Add a Cake</title>
+  </head>
+  <body>
+    <h1>Add a new Cake</h1>
+    <form action="/cakes" method="POST">
+        <label for="name">Name:</label>
+        <input type="text" name="name" id="name" />
+
+        <label for="description">Description:</label>
+        
+        <input type="text" name="description" id="description" /> 
+
+        <label for="image">Cake Image:</label>
+        <input type="text" name="image" required>
+
+        <div class="checkbox-div">
+        <label for="inStock">Cake is in stock</label>
+        <input type="checkbox" name="inStock" id="inStock" />
+        </div>
+
+        <button type="submit">Add Cake</button>
+        <a href="/cakes/">Back to Cakes</a>
+    </form>
+  </body>
+</html> 
